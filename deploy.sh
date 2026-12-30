@@ -35,5 +35,10 @@ mkdir -p "$(dirname "$LOG")" "$DEPLOY"
     mkdir -p "$DEPLOY/archive"
     cp -Rf archive/. "$DEPLOY/archive/"
   fi
+  # Short link: lifepointeng.org/gl/crossover
+  if [ -d crossover ]; then
+    mkdir -p "/home/lifepoin/public_html/gl/crossover"
+    cp -Rf crossover/. "/home/lifepoin/public_html/gl/crossover/"
+  fi
   echo "Deployed to $DEPLOY"
 } >> "$LOG" 2>&1
